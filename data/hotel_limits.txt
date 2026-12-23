@@ -1,0 +1,12 @@
+HOTEL REIMBURSEMENT LIMITS
+
+The nightly hotel reimbursement cap depends on employee
+grade and city category.
+
+Grade A: Metro INR 4000, Other INR 3000.
+Grade B: Metro INR 3000, Other INR 2200.
+Grade C: Metro INR 2000, Other INR 1500.
+
+These caps include taxes.
+For this exercise, the same nightly charge applies to
+every night of the stay.
